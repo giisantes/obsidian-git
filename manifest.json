@@ -1,0 +1,9 @@
+{
+  "id": "giisantes-git-publisher",
+  "name": "Git Publisher",
+  "version": "0.1.0",
+  "minAppVersion": "1.11.4",
+  "description": "Publish selected vault files, folders and tagged notes to a GitHub branch.",
+  "author": "giisantes",
+  "isDesktopOnly": true
+}
